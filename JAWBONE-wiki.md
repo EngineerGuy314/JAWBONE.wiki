@@ -5,15 +5,16 @@
 2. [What does "JAWBONE" mean](#what-does-jawbone-mean)
 3. [Power requirements](#power-requirements)
 4. [Quick Start instructions](#quick-start-instructions)
-5. [What is "basic" telemetry](#what-is-basic-telemetry)
-6. [How to pick a "channel"](#how-to-pick-a-channel)
-7. [Extended Telemetry overview](#extended-telemetry-overview)
-8. [Extended Telemetry specifics](#extended-telemetry-specifics)
-9. [Schematics](#schematics)
-10. [Pictures](#pictures)
-11. [Flight examples](#flight-examples)
-12. [Making Hydrogen](#making-hydrogen)
-13. [Disclaimers](#disclaimers)
+5. [Compiling it yourself](#compiling-it-yourself)
+6. [What is "basic" telemetry](#what-is-basic-telemetry)
+7. [How to pick a "channel"](#how-to-pick-a-channel)
+8. [Extended Telemetry overview](#extended-telemetry-overview)
+9. [Extended Telemetry specifics](#extended-telemetry-specifics)
+10. [Schematics](#schematics)
+11. [Pictures](#pictures)
+12. [Flight examples](#flight-examples)
+13. [Making Hydrogen](#making-hydrogen)
+14. [Disclaimers](#disclaimers)
 
 ---
 
@@ -33,6 +34,11 @@ Placeholder text goes here.
 ---
 
 ## Quick Start instructions
+Placeholder text goes here.
+
+---
+
+## Compiling it yourself
 Placeholder text goes here.
 
 ---
