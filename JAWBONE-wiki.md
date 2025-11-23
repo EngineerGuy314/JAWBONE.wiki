@@ -15,8 +15,9 @@
 12. [Pictures](#pictures)
 13. [Flight examples](#flight-examples)
 14. [Making Hydrogen](#making-hydrogen)
-15. [Acknowledegements](acknowledegements)
-15. [Disclaimers](#disclaimers)
+15. [Useful Links](#useful-links)
+16. [Acknowledgements](acknowledgements)
+17. [Disclaimers](#disclaimers)
 
 ---
 
@@ -38,32 +39,47 @@ JAWBONE is an acronym for **Just Another WSPR Beacon of Noisy Electronics**. The
 ## Pros and Cons
 
 **_Pros:_**
-* a
-* b
+* The PCB (easily ordered from JLCPCB) arrives as a complete tracker (no external RaspberryPi Pico needed)
+* Still Cheaper than commercial trackers
+* Fully open source, free and libre. you have permission to fork, change etc 
+* On board voltage booster allows running from ~2V
+* Several pre-configured Extended Telemetry options, including high-resolution positioning
+* Vastly superior performance compared to pico-WSPRer (higher signal output level and purity, and simpler GPS antenna requirement)
 
-
-s
-
-
+**_Cons:_**
+* Use at your own risk. I will gladly try to help with any issues and provide support, but at the end of the day this is just a thing some guy posted to the internet. If you buy a commercial tracker such as a U4B from qrp-labs or a WSPR-TX-pico from Zachtek you have a reputable vendor with a good-faith obligation to provide you a functional device. I have purchased both of those devices in the past and they are excellent trackers from very responsive sellers.
+* Minimum order quantity from JLCPCB is 5
+* JAWBONE is more expensive than purchasing a Traquito/Pi-Pico combination, and definitively more expensive than building a Pico-WSPRer
+* limited to WSPR on the HF ham bands. No VHF or Lora APRS, no LoraWan
+* No geofencing is currently implemented. Yes it will transmit your callsign even when traversing North Korean airspace. If the country where your callsign is registered has a reciprocity/extradition policy with the FCC equivalents of N. Korea, Yemen, Libya etc this project is not for you.
 
 
 ---
 
 ## Power requirements
-The intended power source is solar cells. At a nominal voltage of 3.3v the current consumption is: (3.3V):
+The intended power source is solar cells. The RP2040 main clock runs at only 18Mhz to minimize power. At a nominal input voltage of 3.3v the current consumption is:
 10mA (at idle) 
 34mA (when GPS receiver is active)
 56mA (when transmitting double ended into 70ohm)
 
-The pin marked "5V" feeds into 3.3V ldo regulator, which feeds VBUS. VBUS is boosted if needed by a MCP1640T.
+If relying on the onboard MCP1640T to boost input voltage, the current consumption **increases!** For instance, with **an input voltage of 2.5v (typical 4 cell 52X19mm panel) input current while transmitting is about 80mA.** 
 
-So "5V" is a universal power input, tolerant of anything between 2v and 7v. But the VBUS input can only be fed by sources between 2v and 3.3v. 
+The pin marked "5V" feeds into a 3.3V ldo regulator, which then feeds VBUS. VBUS is boosted if needed by a MCP1640T.
+
+So "5V" is a universal power input, tolerant of anything between approx 2v and 7v. (actual range probably much bigger, needs testing). 
+
+If your power source will never exceed 3.3V you can wire it directly to the VBUS input, and bypass the LDO.
 
 
 ---
 
 ## Quick Start instructions
 Placeholder text goes here.
+-DL uf2
+-serial connection (cable and pogo type connector)
+-putty etc
+-basic menu nav
+-MUST explicitly set params! (ie --- for Telen)
 
 ---
 
@@ -110,10 +126,26 @@ Placeholder text goes here.
 ## Making Hydrogen
 Placeholder text goes here.
 
+
 ---
 
-## Acknowledegements
+## Useful Links
+
+tracking websites
+channel resevreation
+kevins U4B protocol bible
+forum
+
+
+---
+
+## Acknowledgements
 Placeholder text goes here.
+
+kevin,
+Hans
+roman
+Kazu
 
 
 ---
@@ -121,6 +153,7 @@ Placeholder text goes here.
 ## Disclaimers
 Placeholder text goes here.
 
+no geofence!
 
 
 
