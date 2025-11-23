@@ -38,10 +38,8 @@ JAWBONE is an acronym for **Just Another WSPR Beacon of Noisy Electronics**. The
 ## Pros and Cons
 
 **_Pros:_**
-
-*a
-
-*b
+* a
+* b
 
 
 s
