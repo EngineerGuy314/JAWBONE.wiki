@@ -57,13 +57,10 @@ JAWBONE is an acronym for **Just Another WSPR Beacon of Noisy Electronics**. The
 ---
 
 ## Power requirements
-The intended power source is solar cells. The RP2040 main clock runs at only 18Mhz to minimize power. At a nominal input voltage of 3.3v the current consumption is:
-
-10mA (at idle) 
-
-34mA (when GPS receiver is active)
-
-56mA (when transmitting double ended into 70ohm)
+The intended power source is solar cells. The RP2040 main clock runs at only 18Mhz to minimize power. At a nominal input voltage of **3.3v** the current consumption is:
+* 10mA (at idle) 
+* 34mA (when GPS receiver is active)
+* 56mA (when transmitting double ended into 70ohm)
 
 
 If relying on the onboard MCP1640T to boost input voltage, the current consumption **increases!** For instance, with **an input voltage of 2.5v (typical 4 cell 52X19mm panel) input current while transmitting is about 80mA.** 
