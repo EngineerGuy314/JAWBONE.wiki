@@ -2,21 +2,27 @@
 
 ## Table of Contents
 1. [Overview](#overview)
-2. [Power requirements](#power-requirements)
-3. [Quick Start instructions](#quick-start-instructions)
-4. [What is "basic" telemetry](#what-is-basic-telemetry)
-5. [How to pick a "channel"](#how-to-pick-a-channel)
-6. [Extended Telemetry overview](#extended-telemetry-overview)
-7. [Extended Telemetry specifics](#extended-telemetry-specifics)
-8. [Schematics](#schematics)
-9. [Pictures](#pictures)
-10. [Flight examples](#flight-examples)
-11. [Making Hydrogen](#making-hydrogen)
-12. [Disclaimers](#disclaimers)
+2. [What does "JAWBONE" mean](#what-does-jawbone-mean)
+3. [Power requirements](#power-requirements)
+4. [Quick Start instructions](#quick-start-instructions)
+5. [What is "basic" telemetry](#what-is-basic-telemetry)
+6. [How to pick a "channel"](#how-to-pick-a-channel)
+7. [Extended Telemetry overview](#extended-telemetry-overview)
+8. [Extended Telemetry specifics](#extended-telemetry-specifics)
+9. [Schematics](#schematics)
+10. [Pictures](#pictures)
+11. [Flight examples](#flight-examples)
+12. [Making Hydrogen](#making-hydrogen)
+13. [Disclaimers](#disclaimers)
 
 ---
 
 ## Overview
+Placeholder text goes here.
+
+---
+
+## What does "JAWBONE" mean
 Placeholder text goes here.
 
 ---
