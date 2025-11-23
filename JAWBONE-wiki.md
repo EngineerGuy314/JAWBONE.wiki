@@ -22,7 +22,8 @@
 ## Overview
 JAWBONE is software and a custom PCB design for a RP2040 based WSPR Beacon intended for tracking high altitude superpressure balloons (aka Pico Balloons).
 
-![jawbone](https://github.com/user-attachments/assets/c03d8802-0c34-4173-b809-a5d2d00af5f1)
+![jawbone2_sm](https://github.com/user-attachments/assets/c1663f92-b4f8-40fe-bd49-b7e795158772)
+
 
 This is an evolution of my  [pico-WSPRer](https://github.com/EngineerGuy314/pico-WSPRer) project. It is very similar except JAWBONE uses a MS5351 clock generator chip to generate RF instead of abusing the RP2040's internal PLL oscillator. Also, this project is only intended to be used with a custom PCB, there is no longer an option to assemble it from a RaspberryPi Pico and external components (it is probably still possible, but not tested or documented).
 
