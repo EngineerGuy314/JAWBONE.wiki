@@ -117,7 +117,12 @@ Regular WSPR transmissions last 2 minutes and convey only a callsign and a 4 cha
 ---
 
 ## How to pick a "channel"
-Placeholder text goes here.
+
+"Channel" in this context does not refer to a frequency, it refers to one of 600 available combinations of time/lane/ID used to identity telemetry. See the U4B Protocol document referenced in the previous section.
+
+It is very important to choose a channel not already in use, and also to reserve/register it to keep others from using it. 
+
+The best practice for these tasks is subject to change, but currently to check available channels you should consult [[text](https://wsprtv.com/tools/channel_map.html)](https://wsprtv.com/tools/channel_map.html) and [https://traquito.github.io/channelmap/](https://traquito.github.io/channelmap/). Channels can be registered/reserved at [https://traquito.github.io/channelmap/](https://traquito.github.io/channelmap/), [http://lu7aa.org.ar/wsprset.asp](http://lu7aa.org.ar/wsprset.asp) or [http://qrp-labs.com/tracking](http://qrp-labs.com/tracking)
 
 ---
 
