@@ -15,7 +15,7 @@
 15. [Ordering PCBs](#ordering-pcbs)
 16. [Useful Links](#useful-links)
 17. [Special Features](#special-features)
-18. [Acknowledgements](acknowledgements)
+18. [Acknowledgements](#acknowledgements)
 19. [Disclaimers](#disclaimers)
 
 ---
@@ -248,7 +248,7 @@ the raw text from those last two slides, to easy copy/paste, is here:
 If you are using [TWITS](https://github.com/EngineerGuy314/TWITS) to upload position and telemetry to Sondehub, the contents of the config file (twits_ET_CONFIG_ch_382.txt) would be
 
 ```
-#slot 3 (DExt type 5)
+#slot 3 (ET type 5)
 grid7,Count,0,9,1,3
 grid8,Count,0,9,1,3
 grid8,Count,0,23,1,3
@@ -256,7 +256,7 @@ grid10,Count,0,23,1,3
 sinceBoot10,Count,0,100,1,3
 GPS_aqui_10,Count,0,100,1,3
 
-#slot 4 (DExt type 8)
+#slot 4 (ET type 8)
 mins_since_boot,Count,0,6000,1,4
 GPS_aqu_secs,Count,0,200,1,4
 vbus,Count,0,500,1,4
@@ -305,7 +305,9 @@ Placeholder text goes here.
 ---
 
 
+
 ## Useful Links
+
 
 tracking websites
 link to TWITS
@@ -313,8 +315,9 @@ channel resevreation
 kevins U4B protocol bible
 forum
 
----
 
+
+---
 
 ## Special Features
 
@@ -322,6 +325,7 @@ verbosity and optional debug
 Frequency output mode
 Dallas sensors ?
 I2C?
+
 ---
 
 
