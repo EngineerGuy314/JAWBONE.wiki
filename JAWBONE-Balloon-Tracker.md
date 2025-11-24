@@ -329,6 +329,8 @@ The PCB folder has the EasyEDA project file for the board, although its not need
 The Traquito website has an excellent [tutorial](https://traquito.github.io/faq/jlcpcb/) on ordering boards from JLC-PCB. As of October 2025, with tax, tariff and shipping to the US, the cost per board is about $28 USD, assuming you order the minimum quantity of 5 pieces.
 
 The main things to keep in mind when ordering: choose a PCB thickness of 0.8mm, enable any coupons they give you, and for Product description use the dropdown for "Research\Education\DIY\Entertainment" and then select "DIY - HS Code 902300". Otherwise the process is pretty intuitive.
+
+
 ---
 
 ## Useful Links
