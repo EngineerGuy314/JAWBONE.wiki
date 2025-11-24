@@ -1,7 +1,7 @@
 1. [Overview](#overview)
 2. [What does "JAWBONE" mean](#what-does-jawbone-mean)
 3. [Pros/Cons vs other trackers](#pros-and-cons)
-4. [Power requirements](#power-requirements)
+4. [Power requirements and specs](#power-requirements)
 5. [Quick Start instructions](#quick-start-instructions)   NEED
 6. [Compiling it yourself](#compiling-it-yourself)
 7. [What is "basic" telemetry](#what-is-basic-telemetry)
@@ -51,13 +51,14 @@ JAWBONE is an acronym for **Just Another WSPR Beacon of Noisy Electronics**. The
 * limited to WSPR on the HF ham bands. No VHF or Lora APRS, no LoraWan
 * As of now there is no USB connector on board, you must connect a USB cable via soldering or spring pins
 * Configuration is done via Putty or equivalent serial terminal, there is no browser based or standalone GUI for configuration
-* Use at your own risk. I will gladly try to help with any issues and provide support, but at the end of the day this is just a thing some guy posted to the internet. If you buy a commercial tracker such as a U4B from qrp-labs or a WSPR-TX-pico from Zachtek you have a reputable vendor with a good-faith obligation to provide you a functional device. I have purchased both of those devices in the past and they are excellent trackers from very responsive sellers.
+* Use at your own risk. I will gladly try to help with any issues and provide support, but at the end of the day this is just a thing some guy posted to the internet. A commercial tracker such as a U4B from qrp-labs or a WSPR-TX-pico from Zachtek  would come from a reputable vendor with a good-faith obligation to provide you a functional device
 * No geofencing is currently implemented. Yes it will transmit your callsign even when traversing North Korean airspace. If the country where your callsign is registered has a reciprocity/extradition policy with the FCC equivalents of N. Korea, Yemen, Libya etc this project is not for you.
+* There is no RF output filtering on board. 
 
 ---
 
 ## Power requirements
-The intended power source is solar cells. The RP2040 main clock runs at only 18Mhz to minimize power. At a nominal input voltage of **3.3v** the current consumption is:
+The intended power source is solar cells. At a nominal input voltage of **3.3v** the current consumption is:
 * 10mA (at idle) 
 * 34mA (when GPS receiver is active)
 * 56mA (when transmitting double ended into 70ohm)
@@ -71,17 +72,30 @@ So "5V" is a universal power input, tolerant of anything between approx 2v and 7
 
 If your power source will never exceed 3.3V you can wire it directly to the VBUS input, and bypass the LDO.
 
+Misc specs:
+* total weight is 2.2 grams (not including antennas)
+* RP2040 main clock runs at 18Mhz 
+* MS5351 used for RF generation (dual ended, two channels driven anti-phase)
+* ATGM336H dual constellation GNSS receiver (GPS and BeiDou)
+* recommended GPS receiver antenna: 46mm monopole, 28AWG or similar
 
 ---
 
 ## Quick Start instructions
-Placeholder text goes here.
--DL uf2
+
+* the RP2040 micro-controller chip functions like a Raspberry Pi Pico and uses a USB connection for program download and configuration
+* because of reasons, there is no USB connector on the board. You can cut up an old USB and temporarily solder directly to the USB Data +/- pins on the board. However, the spacing of the through hole connections for the USB conductors match a standard pin header, so its recommended to make a simple "plug" like this from a header socket with long leads:
+
+![header connector_b](https://github.com/user-attachments/assets/6b0af13e-fbdf-4a78-a716-fed9db533f3a)
+
+You can put a very slight bend on some of the wires to ensure a snug fit. The board is clearly labelled with 5V, GND, USB Data + and USB Data -. Check the pinout on your USB cable to ensure the correct connections.
+* When first connected to a computer via USB the RP2040 will automatically show up as a USB thumb drive. Simply drag and drop the pre-compiled .uf2 file 
+
 -serial connection (cable and pogo type connector)
 -putty etc
 -basic menu nav
 -MUST explicitly set params! (ie --- for Telen)
-
+- light pattern!
 ---
 
 ## Compiling it yourself
