@@ -85,8 +85,9 @@ Placeholder text goes here.
 ---
 
 ## Compiling it yourself
-Placeholder text goes here.
 
+If you wish to compile the program yourself (after making changes or modifications to the sourcecode) these instructions walk you through it.
+* Prerequisite is a basic linux system. Could be a Raspberry Pi, or a virtual machine running on Windows. You need to be able to access the system via a command prompt or terminal emulator.
 ---
 
 ## What is "basic" telemetry
