@@ -1,4 +1,3 @@
-
 1. [Overview](#overview)
 2. [What does "JAWBONE" mean](#what-does-jawbone-mean)
 3. [Pros/Cons vs other trackers](#pros-and-cons)
