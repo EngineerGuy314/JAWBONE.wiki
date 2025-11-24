@@ -180,14 +180,76 @@ Hans Summers first implemented this on his U4B trackers, although initially limi
 
 Near the end of 2024 Doug Malnati spearheaded development of a more flexible and defined form of Extended Telemetry which is now documented in the [U4B Protocol](https://github.com/knormoyle/U4BProtocol). The pico-WSPRer was one of the first trackers to implement this form of telemetry, and much of the documentation and code comments from that project referred to it as DEXT (Doug's EXtended Telemetry). The DEXT name was needed to differentiate the new form of telemetry from the existing TELEN type, as they were both in service simultaneously. As of November 2025 there are still flights in the air transmitting the TELEN form of telemetry (that were launched before the new protocol was finalized). However the DEXT name is no longer widely used, instead the generic term "Extended Telemetry" or simply ET is assumed to refer to this new, more flexible type of extended telemetry.
 
-The U4B Protocol transmission runs on a 10 minute cycle. There is a 2 minutestandard WSPR transmission, followed by the 2 minute Basic Telemetry transmission. That leaves 3 additional slots that theoretically can be used for Extended Telemetry. At this time, JAWBONE will only work with a max of 2 ET slots in use. This is because the GPS receiver is only powered when not transmitting, so **at least one ET slot must be left open to allow receiving an updated position and time fix.**
+The U4B Protocol transmission runs on a 10 minute cycle. There is a 2 minute standard WSPR transmission, followed by the 2 minute Basic Telemetry transmission. That leaves 3 additional slots that theoretically can be used for Extended Telemetry. At this time, JAWBONE will only work with a max of 2 ET slots in use. This is because the GPS receiver is only powered when not transmitting, so **at least one ET slot must be left open to allow receiving an updated position and time fix.**
 
 ---
 
 ## Extended Telemetry specifics
 
-Just like pico-WSPRer, the JAWBONE has several pre-defined types of Extended Telemetry that can be enabled in the user configuration menu.
-talk abiout leaving one oprn for GPS aquisition!
+Just like pico-WSPRer, the JAWBONE has several pre-defined types of Extended Telemetry that can be enabled in the user configuration menu. These include temperature readings from multiple Dallas "one-wire" sensors such as DS18B20 connected to the ADC1 terminal.
+
+- ET types (for each of the 3 slots)
+  -  -: none
+  -  0: Minutes Since Boot, Minutes since GPS fix, GPS Valid, Sat Count (max: 1000,1000,1,60)
+  -  1: ADC 0, 1, 2 (in tenths) (max: 350, 350, 350) 
+  -  2: bus volts ADC3 (in tenths, scaled), Dallas 1 (and sign), sat count (max: 900,120,1,60)
+  -  3: Dallas OneWire temp 1, 2 (and signs)  (max 120,1,120,1)
+  -  4: Dallas OneWire temp 3, 4 (and signs)  (max 120,1,120,1)
+  -  5: High precision 10 character Maidenhead Grid (MUST BE IN FIRST ET SLOT)
+  -  6: idle and xmit volts, some low res times
+  -  7: high res GPS lock/loss times
+  -  8: some misc items for testing: minutes since boot, seconds for GPS lock, solar panel voltage
+
+(analog values are sent as volt-hundreths, so the max value seen will be about 330. However, if reading ADC3 (which is connected to VBAT via a 3:1 voltage divider) the reading is automatically multiplied by 3. ie a 4.5 Volt battery voltage will be read as 450 if reading ADC3)
+
+The options minutes-since-boot, and minutes-since-GPS-fix-aquired are very useful for debugging flaky voltage supplies or GPS reception.
+
+** adheres to the Extended Telemetry standard except for the following (to simplify implementation):
+  -  no non-zero minimum values
+  -  max of ten values per message
+  -  only step size of 1 is supported
+  -  ET theoretically allows for up to 5 extended telemetry messages per 10 minutes (by skipping actual WSPR Type 1 beacon and basic telemetry). But to maintain tracking capability on multiple sites, a set of 2 U4B style WSPR messages must always be sent each 10 minutes, so you are limited to 3 DEXT messages per period (slots 2,3 and 4).
+
+In order to view the results of Extended Telemetry you must carefully setup your tracking on wsprtv.com or https://traquito.github.io The [TWITS](https://github.com/EngineerGuy314/TWITS) project also can decode ET and post results to sondehub.
+
+For ET type 5 (high resolution position) wsprtv.com and TWITS will also utilize the full 10 characters of Maidenhead grid information when plotting positions on the map!
+
+```
+{ "name": "grid_char7",   "unit": "digit",   "lowValue":   0,    "highValue": 9,    "stepSize": 1   },
+{ "name": "grid_char8",   "unit": "digit",    "lowValue":   0,    "highValue":    9,    "stepSize":  1 },
+{ "name": "grid_char9",   "unit": "alpha",      "lowValue":   0,    "highValue":   23,    "stepSize":  1 },
+{ "name": "grid_char10",  "unit": "alpha",      "lowValue":   0,  "highValue":     23,  "stepSize":  1 },
+{ "name": "since_boot",   "unit": "minutes10",    "lowValue":   0,  "highValue":     100,  "stepSize":  1 },
+{ "name": "since_gps_lock",  "unit": "minutes10",  "lowValue":   0,  "highValue":     100,  "stepSize":  1 },
+```
+![x](https://github.com/user-attachments/assets/b896a2f2-23f7-4a99-a6f1-e69769c42975)
+NOTE: [EXPERIMENTAL] You can use the type 5 DEXT in combination with [TWITS](https://github.com/EngineerGuy314/TWITS) to plot the flight position, in high resolution, on amateur.sondehub.org. TWITS will plot the regular position (6 character grid resolution) in addition to the high resolution (10 character maidenhead grid) on sondehub as two separate ballons. First one will use the channel number as suffix, 2nd one will append an additional 'e' to the suffic to denote Extended resolution. TWITS only looks in the first of the 3 available DEXT slots for the extended resolution positions, so your DEXT config must be "5xx".
+
+For DEXT type 6 (misc voltages and times, see above) the extended telemetry configuration on the traquito site looks like this:
+
+```
+{ "name": "VoltsIdle",      "unit": "V",  "lowValue":   0, "highValue": 500,    "stepSize": 1 },
+{ "name": "VoltsTx",    "unit": "V",  "lowValue":   0, "highValue": 500,    "stepSize": 1 },
+{ "name": "MinsSinceBoot",   "unit": "mins",  "lowValue":   0, "highValue": 600,    "stepSize": 10 },
+{ "name": "MinsSinceGPS",       "unit": "mins",  "lowValue":   0, "highValue": 600,    "stepSize": 20 },
+```
+For DEXT type 7 (high resolution GPS lock/loss times) the extended telemetry configuration on the traquito site looks like this:
+
+```
+{ "name": "since_lock",     "unit": "secs",   "lowValue":   0,    "highValue": 3600,    "stepSize": 1   },
+{ "name": "since_loss",      "unit": "secs",    "lowValue":   0,    "highValue":    3600,    "stepSize":  1   },
+{ "name": "since_boot_tens",      "unit": "mins",    "lowValue":   0,    "highValue":    36,    "stepSize":  1   },
+```
+
+For DEXT type 8 (misc GPS stats) the extended telemetry configuration on the traquito site looks like this:
+
+```
+{ "name": "most_sats_seen_today",      "unit": "Count",  "lowValue":   0, "highValue": 60,    "stepSize": 1 },
+{ "name": "seconds_for_1st_aquisition","unit": "Count","lowValue":   0, "highValue": 1800,    "stepSize": 1 },
+{ "name": "Vbus",   "unit": "mV",  "lowValue":   0, "highValue": 900,    "stepSize": 1 },
+```
+
+
 
 ---
 
