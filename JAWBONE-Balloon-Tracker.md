@@ -116,8 +116,9 @@ Some other tips:
 * Each character in the extended Telemetry configuration corresponds to one of the 3 available ET slots (explained in greater detail in the "Extended Telemetry specifics" section below). But for example, in this example Telemetry configuration is 58- which means the first ET slot will be "type 5", the second will be "type 8" and the 3rd ET slot is disabled. This is important because during that slot there won't be any transmission, so the tracker can re-enable the GPS receiver to obtain a fresh position fix.
 * Verbosity and Optional Debug should be set to 0 (zero) for flight. They are explained in the Special Features section below
 * The LED on the tracker is very useful for troubleshooting. The meanings of the different blink patterns:
-*  s
-*  d
+    * s
+    * d
+
 ---
 
 ## Compiling it yourself
