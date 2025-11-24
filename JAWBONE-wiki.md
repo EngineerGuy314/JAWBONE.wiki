@@ -111,7 +111,8 @@ If you wish to compile the program yourself (after making changes or modificatio
 ---
 
 ## What is "basic" telemetry
-Placeholder text goes here.
+
+Regular WSPR transmissions last 2 minutes and convey only a callsign and a 4 character Maidenhead grid location. "Basic" telemetry was original created by Hans Summers (G0UPL) from qrp-labs.com, and involves sending a second 2 minute transmission that encodes an additional 2 characters of location grid, altitude, voltage and temperature. He also developed the "600 channel" system that allows multiple users to utilize Basic Telemetry. Kevin Normoyle (AD6Z) maintains a community driven document that strives to be the de-facto definition of the telemetry protocols and the channel system here: [https://github.com/knormoyle/U4BProtocol](https://github.com/knormoyle/U4BProtocol) 
 
 ---
 
