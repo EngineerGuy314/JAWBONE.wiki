@@ -10,7 +10,6 @@
 10. [Extended Telemetry specifics](#extended-telemetry-specifics)
 11. [Schematics](#schematics)
 12. [Pictures](#pictures)
-13. [Flight examples](#flight-examples)
 14. [Making Hydrogen](#making-hydrogen)
 15. [Ordering PCBs](#ordering-pcbs)
 16. [Useful Links](#useful-links)
@@ -84,6 +83,7 @@ Misc specs:
 * MS5351 used for RF generation (dual ended, two channels driven anti-phase)
 * ATGM336H dual constellation GNSS receiver (GPS and BeiDou)
 * recommended GPS receiver antenna: 46mm monopole, 28AWG or similar
+* recommended transmit antenna: center fed dipole, trimmed to your band, attached to the two RF pins
 
 ---
 
@@ -279,23 +279,36 @@ vbus,Count,0,500,1,4
 
 ![schema](https://github.com/user-attachments/assets/8742da61-1c95-4ad9-a791-504d23177f69)
 
+As a PDF file:
+
 [JAWBONE schematics as PDF.pdf](https://github.com/user-attachments/files/23727183/JAWBONE.schematics.as.PDF.pdf)
 
 
 ---
 
 ## Pictures
-Placeholder text goes here.
 
----
+![cropped](https://github.com/user-attachments/assets/1634a393-9cd7-44b2-ae49-e06fbff43f96)
 
-## Flight examples
-Placeholder text goes here.
+This picture shows the attachment of a 46mm monopole for GPS receive antenna. The 3 solar panels are isolated from each other with LM66100 diodes on the smaller PCB. Project and Gerber/BOM for the diode board are also in the /PCB folder
+
+![jawbone2](https://github.com/user-attachments/assets/ed678b95-3c00-4b11-80e7-84f773b43f7f)
+
+![2nd](https://github.com/user-attachments/assets/2ccb4943-0c79-4cc4-aff8-d752e6eaba5b)
+
+The 2nd JAWBONE before flight, glued underneath a single horizontal solar panel. Because of the onboard voltage booster it can easily run on 4 cells.
 
 ---
 
 ## Making Hydrogen
-Placeholder text goes here.
+
+Hydrogen is more buoyant than helium, and supposedly does not diffuse through plastic as readily. It is not always easy to buy hydrogen, and you will end up paying a lot.
+
+I did have one successful launch where I made the hydrogen from a lye, water and aluminum reaction. Very dangerous, not recommended. Also, even though I waited for the reaction chamber to cool off before releasing the hydrogen, it still contained a lot of water vapor. My reaction chamber was an old propane tank with some plumbing bits that contained the dry lye and aluminum pellets. I then removed all the air with a vacuum pump before injecting water. I don't know what temperature and pressure was reached before things cooled down, but I do not recommend or condone such an experiment.
+
+![reactor](https://github.com/user-attachments/assets/22e53783-7b60-4d3f-a99d-952dbabce75f)
+
+
 
 ---
 
