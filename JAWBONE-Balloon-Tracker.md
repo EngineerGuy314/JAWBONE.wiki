@@ -2,7 +2,7 @@
 2. [What does "JAWBONE" mean](#what-does-jawbone-mean)
 3. [Pros/Cons vs other trackers](#pros-and-cons)
 4. [Power requirements and specs](#power-requirements)
-5. [Quick Start instructions](#quick-start-instructions)   NEED
+5. [Quick Start instructions](#quick-start-instructions)   
 6. [Compiling it yourself](#compiling-it-yourself)
 7. [What is "basic" telemetry](#what-is-basic-telemetry)
 8. [How to pick a "channel"](#how-to-pick-a-channel)
@@ -41,7 +41,7 @@ JAWBONE is an acronym for **Just Another WSPR Beacon of Noisy Electronics**. The
 * Still Cheaper than commercial trackers
 * Fully open source, free and libre. you have permission to fork, change etc 
 * On board voltage booster allows running from ~2V
-* Several pre-configured Extended Telemetry options, including high-resolution positioning
+* Several pre-configured Extended Telemetry options, including high-resolution positioning, analog voltage values, etc
 * Vastly superior performance compared to pico-WSPRer (higher signal output level and purity, and simpler GPS antenna requirement)
 * After the initial program is loaded on the tracker, all user configuration is done via Putty or equivalent serial terminal and stored in nonvolatile flash memory, there is no need to recompile the program
 
@@ -102,8 +102,17 @@ You can put a very slight bend on some of the wires to ensure a snug fit. The bo
 
 * As soon as you plug in the tracker click connect in Putty and start tapping the spacebar to interrupt the boot process. Hopefully you will see something like this:
 
+![abb](https://github.com/user-attachments/assets/dca4b79a-ab80-49d3-ae5d-d491705ec02e)
 
+Configuration is mostly self explanatory. For instance, to change the callsign press 'C', then type in your callsign and press enter.
 
+**VERY IMPORTANT! The first time you configure a JAWBONE the user-config menu will probably read garbage values out of NVRAM. Go through EACH AND EVERY configuration option and enter a value, even if they already look correct!**
+
+Some other tips:
+* The Suffix/Zachtek option is going to be removed, but for now, disable it by configuring with a - (hyphen, aka dash, aka minus-sign)
+* The default Band is H which is 20 Meter. Other options are F:40,G:30,H:20,I:17,J:15,K:12,L:10,M:6 (ie if you want it to transmit on 10 Meter you enter an L for the band selection)
+* The extended Telemetry configuration requires 3 (three) characters. To completely disable it enter 3 hyphens: ---
+* Each character in the extended Telemetry configuration corresponds to one of the 3 available ET slots (explained in greater detail in the "Extended Telemetry specifics" section below). But for example, in this example Telemetry configuration is 58- which means the first ET slot will be "type 5", the second will be "type 8" and the 3rd ET slot is disabled. This is important because during that slot there won't be any transmission, so the tracker can re-enable the GPS receiver to obtain a fresh position fix.
 
 -serial connection (cable and pogo type connector)
 -putty etc
@@ -163,11 +172,13 @@ Hans Summers first implemented this on his U4B trackers, although initially limi
 
 Near the end of 2024 Doug Malnati spearheaded development of a more flexible and defined form of Extended Telemetry which is now documented in the [U4B Protocol](https://github.com/knormoyle/U4BProtocol). The pico-WSPRer was one of the first trackers to implement this form of telemetry, and much of the documentation and code comments from that project referred to it as DEXT (Doug's EXtended Telemetry). The DEXT name was needed to differentiate the new form of telemetry from the existing TELEN type, as they were both in service simultaneously. As of November 2025 there are still flights in the air transmitting the TELEN form of telemetry (that were launched before the new protocol was finalized). However the DEXT name is no longer widely used, instead the generic term "Extended Telemetry" or simply ET is assumed to refer to this new, more flexible type of extended telemetry. 
 
+The U4B Protocol transmission runs on a 10 minute cycle. There is a 2 minute standard WSPR transmission, followed by the 2 minute Basic Telemetry transmission. That leaves 3 additional slots that theoretically can be used for Extended Telemetry. At this time, JAWBONE will only work with a max of 2 ET slots in use. This is because the GPS receiver is only powered when not transmitting, so at least one ET slot must be left open to allow receiving an updated position and time fix.
 ---
 
 ## Extended Telemetry specifics
 
 Just like pico-WSPRer, the JAWBONE has several pre-defined types of Extended Telemetry that can be enabled in the user configuration menu.
+talk abiout leaving one oprn for GPS aquisition!
 
 ---
 
