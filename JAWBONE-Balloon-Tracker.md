@@ -85,11 +85,11 @@ Misc specs:
 ## Quick Start instructions
 * pre-compiled .uf2 binary file is [here](https://github.com/EngineerGuy314/JAWBONE/raw/main/build/JAWBONE.uf2) 
 * the RP2040 micro-controller chip functions like a Raspberry Pi Pico and uses a USB connection for program download and configuration
-* because of reasons, there is no USB connector on the board. You can cut up an old USB and temporarily solder directly to the USB Data +/- pins on the board. However, the spacing of the through hole connections for the USB conductors match a standard pin header, so its recommended to make a simple "plug" like this from a header socket with long leads:
+* because of reasons, there is no USB connector on the board. You can cut up an old USB cable and temporarily solder directly to the USB Data +/- pins on the board. However, the spacing of the through hole connections for the USB conductors match a standard pin header, so its recommended to make a simple "plug" like this from a header socket with long leads:
 
 ![header connector_b](https://github.com/user-attachments/assets/6b0af13e-fbdf-4a78-a716-fed9db533f3a)
 
-You can put a very slight bend on some of the wires to ensure a snug fit. The board is clearly labelled with 5V, GND, USB Data + and USB Data -. Check the pinout on your USB cable to ensure the correct connections.
+You can put a very slight bend on some of the wires to ensure a snug fit. The board is clearly labelled with 5V, GND, USB Data + and USB Data -. Check the pinout on your USB cable to ensure the correct connections!
 * When first connected to a computer via USB the RP2040 will automatically show up as a USB thumb drive. Simply drag and drop the pre-compiled JAWBONE.uf2 file from [here](https://github.com/EngineerGuy314/JAWBONE/raw/main/build/JAWBONE.uf2) into it
 * (after then rebooting, the tracker will never enter that special thumb-drive mode again, unless you connect the BOOT pin to ground before plugging in the USB cable. not needed unless you compile a new version of the program)
 * After rebooting, the device will show up as a generic serial device. Consult your Device Manager or equivalent to see what com port number it shows up as
@@ -113,7 +113,7 @@ Some other tips:
 * The Suffix/Zachtek option is going to be removed, but for now, disable it by configuring with a - (hyphen, aka dash, aka minus-sign)
 * The default Band is H which is 20 Meter. Other options are F:40,G:30,H:20,I:17,J:15,K:12,L:10,M:6 (ie if you want it to transmit on 10 Meter you enter an L for the band selection)
 * The extended Telemetry configuration requires 3 (three) characters. To completely disable it enter 3 hyphens: ---
-* Each character in the extended Telemetry configuration corresponds to one of the 3 available ET slots (explained in greater detail in the "Extended Telemetry specifics" section below). But for example, in this example Telemetry configuration is 58- which means the first ET slot will be "type 5", the second will be "type 8" and the 3rd ET slot is disabled. This is important because during that slot there won't be any transmission, so the tracker can re-enable the GPS receiver to obtain a fresh position fix.
+* Each character in the extended Telemetry configuration corresponds to one of the 3 available ET slots (explained in the "Extended Telemetry specifics" section below). But for example, in this example Telemetry configuration is 58- which means the first ET slot will be "type 5", the second will be "type 8" and the 3rd ET slot is disabled. You need at least one of the ET slots to be disabled so the tracker can re-enable the GPS receiver to obtain a fresh position fix.
 * Verbosity and Optional Debug should be set to 0 (zero) for flight. They are explained in the Special Features section below
 * The LED on the tracker is very useful for troubleshooting. The meanings of the different blink patterns:
     * rapid blinking: no serial data being received from GPS module (normal during boot sequence for a few seconds)
@@ -127,7 +127,7 @@ Some other tips:
 ## Compiling it yourself
 
 If you wish to compile the program yourself (after making changes or modifications to the sourcecode) these instructions walk you through it. 
-* The main prerequisite is access to a basic linux system that could be running on a Raspberry Pi, or a virtual machine on Windows, etc. The OS I used for testing is a headless Debian install, but anything should work. You need to understand the rudiments of working with linux, but if you follow these instructions you don't need any experience with Makefiles or compilers or SDKs etc, just enter these commands:
+* The main prerequisite is access to a basic linux system that could be running on a Raspberry Pi, or a virtual machine on Windows, etc. The OS I used for testing is a headless Debian install, but anything should work. You need to understand the rudiments of linux and C, but if you follow these instructions you don't need any experience with Makefiles or compilers or SDKs etc, just enter these commands:
 ```sudo apt-get update
  sudo apt-get upgrade
  sudo apt install cmake gcc-arm-none-eabi libnewlib-arm-none-eabi build-essential --fix-missing
