@@ -219,7 +219,11 @@ As an example, the first JAWBONE flight flew from october 5 through october 19 w
 ) and [WSPRTV.com site](https://wsprtv.com/?cs=KC3LBR&ch=382&band=20m&start_date=2025-10-05&end_date=2025-10-19&et_dec=et0:0,s:2_10:t100,10:t101,24:0:1,24:0:1,101:0:1,101:0:1~et0:0,s:3_61:0:1,1801:0:1,901:0:1&et_labels=Grid9,Grid10,Uptime,GPSFixAge,MaxSatsToday,FirstGPSFix,VBus&et_units=,,,s,,s,mV
 )
 
-now
+Here are screenshots of how thats configured on WSPRTV (note, what I call Extended Telemetry slots 1, 2 and 3 are considered slots 2,3 and 4 on WSPRTV)
+
+
+![1](https://github.com/user-attachments/assets/449dafcb-323b-4927-90f0-86d32853df7f)
+![2](https://github.com/user-attachments/assets/ffe4dfa4-80d5-4c31-84c6-13dea351d953)
 
 
 
