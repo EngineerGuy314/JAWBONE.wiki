@@ -120,7 +120,7 @@ Regular WSPR transmissions last 2 minutes and convey only a callsign and a 4 cha
 
 "Channel" in this context does not refer to a frequency, it refers to one of 600 available combinations of time/lane/ID used to identity telemetry. See the U4B Protocol document referenced in the previous section.
 
-It is very important to choose a channel not already in use, and also to reserve/register it to keep others from using it. 
+It is **very important to choose a channel not already in use, and also to reserve/register it** to keep others from using it. 
 
 The best practice for these tasks is subject to change, but currently to check available channels you should consult [https://wsprtv.com/tools/channel_map.html](https://wsprtv.com/tools/channel_map.html) and [https://traquito.github.io/channelmap/](https://traquito.github.io/channelmap/). 
 
@@ -129,7 +129,12 @@ Channels can be registered/reserved at [https://traquito.github.io/channelmap/](
 ---
 
 ## Extended Telemetry overview
-Placeholder text goes here.
+
+"Extended" telemetry is a way for trackers to send additional, arbitrary data that gets received and recorded by the same worldwide WSPR monitoring system used for regular beacons. 
+
+Hans Summers first implemented this on his U4B trackers, although initially limited to M and N (two large integers). Documentation from that period sometimes refers to this system as TELEN.
+
+Near the end of 2024 Doug Malnati spearheaded development of a more flexible and defined form of Extended Telemetry which is now documented in the [U4B Protocol](https://github.com/knormoyle/U4BProtocol). The pico-WSPRer was one of the first trackers to implement this form of telemetry, and much of the documentation and code comments from that project referred to it as DEXT (Doug's EXtended Telemetry). The DEXT name was needed to differentiate the new form of telemetry from the existing TELEN type, as they were both in service simultaneously. As of November 2025 there are still flights in the air transmitting the TELEN form of telemetry (that were launched before the new protocol was finalized). However the DEXT name is no longer widely used, instead the generic term "Extended Telemetry" or simply ET is assumed to refer to this new, more flexible type of extended telemetry. 
 
 ---
 
