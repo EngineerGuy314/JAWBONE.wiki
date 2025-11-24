@@ -86,8 +86,21 @@ Placeholder text goes here.
 
 ## Compiling it yourself
 
-If you wish to compile the program yourself (after making changes or modifications to the sourcecode) these instructions walk you through it.
-* Prerequisite is a basic linux system. Could be a Raspberry Pi, or a virtual machine running on Windows. You need to be able to access the system via a command prompt or terminal emulator.
+If you wish to compile the program yourself (after making changes or modifications to the sourcecode) these instructions walk you through it. The main prerequisite is access to a basic linux system that could be running on a Raspberry Pi, or a virtual machine on Windows, etc. The OS I used for testing is a headless Debian install, but anything should work. You need to understand the rudiments of working with linux, but if you follow these instructions you don't need any experience with Makefiles or compilers or SDKs etc, just enter these commands:
+```sudo apt-get update
+ sudo apt-get upgrade
+ sudo apt install cmake gcc-arm-none-eabi libnewlib-arm-none-eabi build-essential --fix-missing
+ sudo apt install g++ libstdc++-arm-none-eabi-newlib
+ sudo apt install git
+ git clone https://github.com/raspberrypi/pico-sdk.git 
+ git clone https://github.com/raspberrypi/pico-extras
+ cd pico-sdk
+ git submodule update --init
+ echo "export PICO_SDK_PATH=~/pico-sdk" >> ~/.bashrc
+ echo "export PICO_EXTRAS_PATH=~/pico-extras" >> ~/.bashrc
+ source ~/.bashrc
+ sudo reboot
+```
 ---
 
 ## What is "basic" telemetry
