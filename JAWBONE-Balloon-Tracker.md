@@ -309,7 +309,7 @@ I did have one successful launch where I made the hydrogen from a lye, water and
 ![reactor](https://github.com/user-attachments/assets/22e53783-7b60-4d3f-a99d-952dbabce75f)
 
 
-A much safer option is a PEMS cell that produces hydrogen from distilled water. My first setup was a "50ml" cell that could produce enough helium for a launch in about 14 hours.
+A much safer option is a PEMS cell that produces hydrogen from distilled water. My first setup was a "50ml" cell that could produce enough hydrogen for a launch in about 14 hours.
 
 ![Photo Aug 02 2025, 7 00 45 PM](https://github.com/user-attachments/assets/4062c89c-59b0-44fd-b842-e486b32bcfe4)
 
