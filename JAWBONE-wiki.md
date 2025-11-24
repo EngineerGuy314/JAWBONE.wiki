@@ -122,7 +122,9 @@ Regular WSPR transmissions last 2 minutes and convey only a callsign and a 4 cha
 
 It is very important to choose a channel not already in use, and also to reserve/register it to keep others from using it. 
 
-The best practice for these tasks is subject to change, but currently to check available channels you should consult [[text](https://wsprtv.com/tools/channel_map.html)](https://wsprtv.com/tools/channel_map.html) and [https://traquito.github.io/channelmap/](https://traquito.github.io/channelmap/). Channels can be registered/reserved at [https://traquito.github.io/channelmap/](https://traquito.github.io/channelmap/), [http://lu7aa.org.ar/wsprset.asp](http://lu7aa.org.ar/wsprset.asp) or [http://qrp-labs.com/tracking](http://qrp-labs.com/tracking)
+The best practice for these tasks is subject to change, but currently to check available channels you should consult [https://wsprtv.com/tools/channel_map.html](https://wsprtv.com/tools/channel_map.html) and [https://traquito.github.io/channelmap/](https://traquito.github.io/channelmap/). 
+
+Channels can be registered/reserved at [https://traquito.github.io/channelmap/](https://traquito.github.io/channelmap/), [http://lu7aa.org.ar/wsprset.asp](http://lu7aa.org.ar/wsprset.asp) or [http://qrp-labs.com/tracking](http://qrp-labs.com/tracking)
 
 ---
 
