@@ -387,21 +387,13 @@ I owe a great big thank you to Roman Piksaykin (https://github.com/RPiks/). The 
 
 I also received tremendous assistance from Kazu AG6NS. He allowed me to use his https://github.com/kaduhi/pico-fractional-pll library in previous versions of my tracker, and although its no longer used in JAWBONE, there are still trackers afloat that have been broadcasting with his brilliant code for many months! Also, part of the core of my PCB design is taken from his work on https://github.com/kaduhi/sf-hab_rp2040_picoballoon_tracker_pcb_gen1
 
-doug
-kevin,
-
-Hans
-
-
+And thank you to Hans Summer, whose I2C and PLL routines I used from https://www.qrp-labs.com/images/uarduino/uard_demo.ino
 
 ---
 
 ## Disclaimers
-Placeholder text goes here.
 
-no geofence!
-
-
+This project transmits on amateur ham radio bands: you must have an appropriate amateur radio license to do so legally. Also, the MS53513 theoretically generates a square wave, which theoretically has an infinite number of high order harmonics. However, it is not particularly efficient at generating very high RF energy, and uses no amplifier. Furthermore, the dipole transmission antenna is trimmed to be resonant at your desired band and does not do a very good job at radiating anything else. During testing the amount of RF energy actually emitted outside of the passband and was well within limits. You are encouraged to perform your own testing and utilize additional filtering as needed to meet your local regulations.
 
 
 
