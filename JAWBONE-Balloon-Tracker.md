@@ -335,32 +335,34 @@ The main things to keep in mind when ordering: choose a PCB thickness of 0.8mm, 
 
 
 tracking resources:
+
 [TRAQUITO](https://traquito.github.io/search/spots/dashboard)
+
 [WSPRTV](wsprtv.com)
+
 [TWITS](https://github.com/EngineerGuy314/TWITS)
 
 [Traquito Guide to ordering PCBS](https://traquito.github.io/faq/jlcpcb/)
 
 For checking channel availability:
+
 [https://wsprtv.com/tools/channel_map.html](https://wsprtv.com/tools/channel_map.html) 
+
 [https://traquito.github.io/channelmap/](https://traquito.github.io/channelmap/)
 
-For checking channel reservation:
-[text](url)
-[text](url)
-[text](url)
-[text](url)
+For reserving channels:
 
-to check available channels you should consult [https://wsprtv.com/tools/channel_map.html](https://wsprtv.com/tools/channel_map.html) and [https://traquito.github.io/channelmap/](https://traquito.github.io/channelmap/). 
+[https://wsprtv.com/tools/channel_map.html](https://wsprtv.com/tools/channel_map.html) 
 
-Channels can be registered/reserved at [https://traquito.github.io/channelmap/](https://traquito.github.io/channelmap/), [http://lu7aa.org.ar/wsprset.asp](http://lu7aa.org.ar/wsprset.asp) or [http://qrp-labs.com/tracking](http://qrp-labs.com/tracking)
+[https://traquito.github.io/channelmap/](https://traquito.github.io/channelmap/). 
 
+U4B Telemetry Protocol and Channel system reference:
 
+[U4BProtocol](https://github.com/knormoyle/U4BProtocol) 
 
-channel resevreation
-kevins U4B protocol bible
-forum
+Extremely helpful forum for all things pico balloon:
 
+[groups.io/picoballoon](https://groups.io/g/picoballoon/) 
 
 
 ---
