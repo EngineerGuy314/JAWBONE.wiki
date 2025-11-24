@@ -369,22 +369,28 @@ Extremely helpful forum for all things pico balloon:
 
 ## Special Features
 
-verbosity and optional debug
-Frequency output mode
-Dallas sensors ?
-I2C?
+There is a verbosity setting in the user-config menu, if set to a number between 1 and 9 it will show diagnostic and status information if you are connected to via the USB serial port during operation. 
+
+"Optional Debug" is a similar but more fine tuned method of seeing certain information. Enabling the 2nd bit causes a small subset of debug messages. Setting the 1st bit (ie setting Option-Debug equal to any odd number) will dump the raw data messages from the GPS module.
+
+The "Frequency output" mode in the user setup menu can be used to enable the Mi5351 module and output a fixed frequency, like a carrier wave. Good for testing antennas and measuring power consumption.
+
+The tracker can read/write to devices over I2C. A bare template/example for this exists in main.c, but can't be utilized unless the program is customized and recompiled. 
 
 ---
 
 
 
 ## Acknowledgements
-Placeholder text goes here.
 
+I owe a great big thank you to Roman Piksaykin (https://github.com/RPiks/). The original version of my pico-WSPRer tracker was 90% the code from his project. Nearly everything has been changed since then, but some of the programming and structures are still directly descended from RPiks.
+
+I also received tremendous assistance from Kazu AG6NS. He allowed me to use his https://github.com/kaduhi/pico-fractional-pll library in previous versions of my tracker, and although its no longer used in JAWBONE, there are still trackers afloat that have been broadcasting with his brilliant code for many months! Also, part of the core of my PCB design is taken from his work on https://github.com/kaduhi/sf-hab_rp2040_picoballoon_tracker_pcb_gen1
+
+doug
 kevin,
+
 Hans
-roman
-Kazu
 
 
 
