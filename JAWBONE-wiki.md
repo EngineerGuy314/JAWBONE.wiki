@@ -46,14 +46,16 @@ JAWBONE is an acronym for **Just Another WSPR Beacon of Noisy Electronics**. The
 * On board voltage booster allows running from ~2V
 * Several pre-configured Extended Telemetry options, including high-resolution positioning
 * Vastly superior performance compared to pico-WSPRer (higher signal output level and purity, and simpler GPS antenna requirement)
+* After the initial program is loaded on the tracker, all user configuration is done via Putty or equivalent serial terminal and stored in nonvolatile flash memory, there is no need to recompile the program
 
 **_Cons:_**
-* Use at your own risk. I will gladly try to help with any issues and provide support, but at the end of the day this is just a thing some guy posted to the internet. If you buy a commercial tracker such as a U4B from qrp-labs or a WSPR-TX-pico from Zachtek you have a reputable vendor with a good-faith obligation to provide you a functional device. I have purchased both of those devices in the past and they are excellent trackers from very responsive sellers.
 * Minimum order quantity from JLCPCB is 5
-* JAWBONE is more expensive than purchasing a Traquito/Pi-Pico combination, and definitively more expensive than building a Pico-WSPRer
+* JAWBONE is somewhat more expensive than purchasing a Traquito/Pi-Pico combination, and definitively more expensive than building a Pico-WSPRer
 * limited to WSPR on the HF ham bands. No VHF or Lora APRS, no LoraWan
+* As of now there is no USB connector on board, you must connect a USB cable via soldering or spring pins
+* Configuration is done via Putty or equivalent serial terminal, there is no browser based or standalone GUI for configuration
+* Use at your own risk. I will gladly try to help with any issues and provide support, but at the end of the day this is just a thing some guy posted to the internet. If you buy a commercial tracker such as a U4B from qrp-labs or a WSPR-TX-pico from Zachtek you have a reputable vendor with a good-faith obligation to provide you a functional device. I have purchased both of those devices in the past and they are excellent trackers from very responsive sellers.
 * No geofencing is currently implemented. Yes it will transmit your callsign even when traversing North Korean airspace. If the country where your callsign is registered has a reciprocity/extradition policy with the FCC equivalents of N. Korea, Yemen, Libya etc this project is not for you.
-
 
 ---
 
@@ -139,7 +141,8 @@ Near the end of 2024 Doug Malnati spearheaded development of a more flexible and
 ---
 
 ## Extended Telemetry specifics
-Placeholder text goes here.
+
+Just like pico-WSPRer, the JAWBONE has several pre-defined types of Extended Telemetry that can be enabled in the user configuration menu.
 
 ---
 
