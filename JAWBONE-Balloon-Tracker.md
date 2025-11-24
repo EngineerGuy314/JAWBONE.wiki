@@ -2,7 +2,7 @@
 2. [What does "JAWBONE" mean](#what-does-jawbone-mean)
 3. [Pros/Cons vs other trackers](#pros-and-cons)
 4. [Power requirements and specs](#power-requirements)
-5. [Quick Start instructions](#quick-start-instructions)   
+5. [**QUICK START** instructions](#quick-start-instructions)   
 6. [Compiling it yourself](#compiling-it-yourself)
 7. [What is "basic" telemetry](#what-is-basic-telemetry)
 8. [How to pick a "channel"](#how-to-pick-a-channel)
