@@ -309,21 +309,54 @@ I did have one successful launch where I made the hydrogen from a lye, water and
 ![reactor](https://github.com/user-attachments/assets/22e53783-7b60-4d3f-a99d-952dbabce75f)
 
 
+A much safer option is a PEMS cell that produces hydrogen from distilled water. My first setup was a "50ml" cell that could produce enough helium for a launch in about 14 hours.
+
+![Photo Aug 02 2025, 7 00 45 PM](https://github.com/user-attachments/assets/4062c89c-59b0-44fd-b842-e486b32bcfe4)
+
+My current setup uses a much larger 300ml cell that prepares a balloon for launch in about 3.5 hours.
+
+![300ml](https://github.com/user-attachments/assets/d094d270-a91f-4cfc-894b-621ac249b716)
+
+
+
 
 ---
 
 ## Ordering PCBs
-Placeholder text goes here.
 
+The PCB folder has the EasyEDA project file for the board, although its not needed to place an order. You just need the Gerber, BOM and PickAndPlace files.
+
+The Traquito website has an excellent [tutorial](https://traquito.github.io/faq/jlcpcb/) on ordering boards from JLC-PCB. As of October 2025, with tax, tariff and shipping to the US, the cost per board is about $28 USD, assuming you order the minimum quantity of 5 pieces.
+
+The main things to keep in mind when ordering: choose a PCB thickness of 0.8mm, enable any coupons they give you, and for Product description use the dropdown for "Research\Education\DIY\Entertainment" and then select "DIY - HS Code 902300". Otherwise the process is pretty intuitive.
 ---
-
-
 
 ## Useful Links
 
 
-tracking websites
-link to TWITS
+tracking resources:
+[TRAQUITO](https://traquito.github.io/search/spots/dashboard)
+[WSPRTV](wsprtv.com)
+[TWITS](https://github.com/EngineerGuy314/TWITS)
+
+[Traquito Guide to ordering PCBS](https://traquito.github.io/faq/jlcpcb/)
+
+For checking channel availability:
+[https://wsprtv.com/tools/channel_map.html](https://wsprtv.com/tools/channel_map.html) 
+[https://traquito.github.io/channelmap/](https://traquito.github.io/channelmap/)
+
+For checking channel reservation:
+[text](url)
+[text](url)
+[text](url)
+[text](url)
+
+to check available channels you should consult [https://wsprtv.com/tools/channel_map.html](https://wsprtv.com/tools/channel_map.html) and [https://traquito.github.io/channelmap/](https://traquito.github.io/channelmap/). 
+
+Channels can be registered/reserved at [https://traquito.github.io/channelmap/](https://traquito.github.io/channelmap/), [http://lu7aa.org.ar/wsprset.asp](http://lu7aa.org.ar/wsprset.asp) or [http://qrp-labs.com/tracking](http://qrp-labs.com/tracking)
+
+
+
 channel resevreation
 kevins U4B protocol bible
 forum
