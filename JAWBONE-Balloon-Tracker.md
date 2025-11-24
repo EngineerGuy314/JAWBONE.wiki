@@ -194,8 +194,7 @@ talk abiout leaving one oprn for GPS aquisition!
 
 ![schema](https://github.com/user-attachments/assets/8742da61-1c95-4ad9-a791-504d23177f69)
 
-
-[2f06a21d-28a3-4718-8ec2-fd5df418609a.pdf](https://github.com/user-attachments/files/23727170/2f06a21d-28a3-4718-8ec2-fd5df418609a.pdf)
+[JAWBONE schematics as PDF.pdf](https://github.com/user-attachments/files/23727183/JAWBONE.schematics.as.PDF.pdf)
 
 
 ---
