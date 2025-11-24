@@ -225,6 +225,52 @@ Here are screenshots of how thats configured on WSPRTV (note, what I call Extend
 ![1](https://github.com/user-attachments/assets/449dafcb-323b-4927-90f0-86d32853df7f)
 ![2](https://github.com/user-attachments/assets/ffe4dfa4-80d5-4c31-84c6-13dea351d953)
 
+And here are screenshots of its configuration on Traquito: (note, on this site what I call Extended Telemetry slots 1, 2 and 3 are considered slots 3,4 and 5 on Traquito)
+
+![11](https://github.com/user-attachments/assets/43aa3632-fe21-4a12-bab3-9c242887bc02)
+![22](https://github.com/user-attachments/assets/1694625c-d01e-415f-92a8-bfe5f6266478)
+
+the raw text from those last two slides, to easy copy/paste, is here:
+
+```
+{ "name": "grid_char7",   "unit": "digit",   "lowValue":   0,    "highValue": 9,    "stepSize": 1   },
+{ "name": "grid_char8",   "unit": "digit",    "lowValue":   0,    "highValue":    9,    "stepSize":  1 },
+{ "name": "grid_char9",   "unit": "alpha",      "lowValue":   0,    "highValue":   23,    "stepSize":  1 },
+{ "name": "grid_char10",  "unit": "alpha",      "lowValue":   0,  "highValue":     23,  "stepSize":  1 },
+{ "name": "since_boot",   "unit": "minutes10",    "lowValue":   0,  "highValue":     100,  "stepSize":  1 },
+{ "name": "gps_aquisition",  "unit": "seconds10",  "lowValue":   0,  "highValue":     100,  "stepSize":  1 },
+
+{ "name": "since_boot",      "unit": "mins",  "lowValue":   0, "highValue": 6000,    "stepSize": 1 },
+{ "name": "GPS_aquisition","unit": "secs","lowValue":   0, "highValue": 200,    "stepSize": 1 },
+{ "name": "Vbus",   "unit": "V_hundreths",  "lowValue":   0, "highValue": 500,    "stepSize": 1 },
+```
+
+If you are using [TWITS](https://github.com/EngineerGuy314/TWITS) to upload position and telemetry to Sondehub, the contents of the config file (twits_ET_CONFIG_ch_382.txt) would be
+
+```
+#slot 3 (DExt type 5)
+grid7,Count,0,9,1,3
+grid8,Count,0,9,1,3
+grid8,Count,0,23,1,3
+grid10,Count,0,23,1,3
+sinceBoot10,Count,0,100,1,3
+GPS_aqui_10,Count,0,100,1,3
+
+#slot 4 (DExt type 8)
+mins_since_boot,Count,0,6000,1,4
+GPS_aqu_secs,Count,0,200,1,4
+vbus,Count,0,500,1,4
+
+#slot 5
+
+
+############################################################################################################################################################
+# DO NOT CHANGE ANYTHING BELOW HERE #
+############################################################################################################################################################
+<EOF><SL3><SL4><SL5><END>
+
+```
+
 
 
 ---
