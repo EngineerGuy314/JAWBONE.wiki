@@ -86,7 +86,8 @@ Placeholder text goes here.
 
 ## Compiling it yourself
 
-If you wish to compile the program yourself (after making changes or modifications to the sourcecode) these instructions walk you through it. The main prerequisite is access to a basic linux system that could be running on a Raspberry Pi, or a virtual machine on Windows, etc. The OS I used for testing is a headless Debian install, but anything should work. You need to understand the rudiments of working with linux, but if you follow these instructions you don't need any experience with Makefiles or compilers or SDKs etc, just enter these commands:
+If you wish to compile the program yourself (after making changes or modifications to the sourcecode) these instructions walk you through it. 
+* The main prerequisite is access to a basic linux system that could be running on a Raspberry Pi, or a virtual machine on Windows, etc. The OS I used for testing is a headless Debian install, but anything should work. You need to understand the rudiments of working with linux, but if you follow these instructions you don't need any experience with Makefiles or compilers or SDKs etc, just enter these commands:
 ```sudo apt-get update
  sudo apt-get upgrade
  sudo apt install cmake gcc-arm-none-eabi libnewlib-arm-none-eabi build-essential --fix-missing
@@ -101,6 +102,12 @@ If you wish to compile the program yourself (after making changes or modificatio
  source ~/.bashrc
  sudo reboot
 ```
+* Those commands will install the C compiler, the SDK from the Raspberry Pi foundation, and configure your build environment. There is most likely a simpler/better way to do this. Feel free to make suggestions.
+* Clone this repository: ```git clone  https://github.com/EngineerGuy314/JAWBONE``` 
+* switch to its directory and execute build: ```cd JAWBONE
+./build.sh```
+* May take a few minutes, if everything works it generates the program as ./build/JAWBONE.uf2
+
 ---
 
 ## What is "basic" telemetry
