@@ -214,40 +214,12 @@ In order to view the results of Extended Telemetry you must carefully setup your
 
 For ET type 5 (high resolution position) wsprtv.com and TWITS will also utilize the full 10 characters of Maidenhead grid information when plotting positions on the map!
 
-```
-{ "name": "grid_char7",   "unit": "digit",   "lowValue":   0,    "highValue": 9,    "stepSize": 1   },
-{ "name": "grid_char8",   "unit": "digit",    "lowValue":   0,    "highValue":    9,    "stepSize":  1 },
-{ "name": "grid_char9",   "unit": "alpha",      "lowValue":   0,    "highValue":   23,    "stepSize":  1 },
-{ "name": "grid_char10",  "unit": "alpha",      "lowValue":   0,  "highValue":     23,  "stepSize":  1 },
-{ "name": "since_boot",   "unit": "minutes10",    "lowValue":   0,  "highValue":     100,  "stepSize":  1 },
-{ "name": "since_gps_lock",  "unit": "minutes10",  "lowValue":   0,  "highValue":     100,  "stepSize":  1 },
-```
-![x](https://github.com/user-attachments/assets/b896a2f2-23f7-4a99-a6f1-e69769c42975)
-NOTE: [EXPERIMENTAL] You can use the type 5 DEXT in combination with [TWITS](https://github.com/EngineerGuy314/TWITS) to plot the flight position, in high resolution, on amateur.sondehub.org. TWITS will plot the regular position (6 character grid resolution) in addition to the high resolution (10 character maidenhead grid) on sondehub as two separate ballons. First one will use the channel number as suffix, 2nd one will append an additional 'e' to the suffic to denote Extended resolution. TWITS only looks in the first of the 3 available DEXT slots for the extended resolution positions, so your DEXT config must be "5xx".
+As an example, the first JAWBONE flight flew from october 5 through october 19 with callsign KC3LBR on channel 382 on the 20 meter band. Its Extended Telemetry config was 58- (first slot type 5 extended position, 2nd slot misc, 3rd slot none). Here are the full tracking links, configured for the ET:
+[Traquito site](https://traquito.github.io/search/spots/dashboard/?band=20m&channel=382&callsign=KC3LBR&dtGte=2025-10-5&dtLte=2025-10-19&slot3MsgDefUserDefined=%7B+%22name%22%3A+%22grid_char7%22%2C+++%22unit%22%3A+%22digit%22%2C+++%22lowValue%22%3A+++0%2C++++%22highValue%22%3A+9%2C++++%22stepSize%22%3A+1+++%7D%2C%0A%7B+%22name%22%3A+%22grid_char8%22%2C+++%22unit%22%3A+%22digit%22%2C++++%22lowValue%22%3A+++0%2C++++%22highValue%22%3A++++9%2C++++%22stepSize%22%3A++1+%7D%2C%0A%7B+%22name%22%3A+%22grid_char9%22%2C+++%22unit%22%3A+%22alpha%22%2C++++++%22lowValue%22%3A+++0%2C++++%22highValue%22%3A+++23%2C++++%22stepSize%22%3A++1+%7D%2C%0A%7B+%22name%22%3A+%22grid_char10%22%2C++%22unit%22%3A+%22alpha%22%2C++++++%22lowValue%22%3A+++0%2C++%22highValue%22%3A+++++23%2C++%22stepSize%22%3A++1+%7D%2C%0A%7B+%22name%22%3A+%22since_boot%22%2C+++%22unit%22%3A+%22minutes10%22%2C++++%22lowValue%22%3A+++0%2C++%22highValue%22%3A+++++100%2C++%22stepSize%22%3A++1+%7D%2C%0A%7B+%22name%22%3A+%22gps_aquisition%22%2C++%22unit%22%3A+%22seconds10%22%2C++%22lowValue%22%3A+++0%2C++%22highValue%22%3A+++++100%2C++%22stepSize%22%3A++1+%7D%2C&slot4MsgDefUserDefined=%7B+%22name%22%3A+%22since_boot%22%2C++++++%22unit%22%3A+%22mins%22%2C++%22lowValue%22%3A+++0%2C+%22highValue%22%3A+6000%2C++++%22stepSize%22%3A+1+%7D%2C%0A%7B+%22name%22%3A+%22GPS_aquisition%22%2C%22unit%22%3A+%22secs%22%2C%22lowValue%22%3A+++0%2C+%22highValue%22%3A+200%2C++++%22stepSize%22%3A+1+%7D%2C%0A%7B+%22name%22%3A+%22Vbus%22%2C+++%22unit%22%3A+%22V_hundreths%22%2C++%22lowValue%22%3A+++0%2C+%22highValue%22%3A+500%2C++++%22stepSize%22%3A+1+%7D%2C 
+) and [WSPRTV.com site](https://wsprtv.com/?cs=KC3LBR&ch=382&band=20m&start_date=2025-10-05&end_date=2025-10-19&et_dec=et0:0,s:2_10:t100,10:t101,24:0:1,24:0:1,101:0:1,101:0:1~et0:0,s:3_61:0:1,1801:0:1,901:0:1&et_labels=Grid9,Grid10,Uptime,GPSFixAge,MaxSatsToday,FirstGPSFix,VBus&et_units=,,,s,,s,mV
+)
 
-For DEXT type 6 (misc voltages and times, see above) the extended telemetry configuration on the traquito site looks like this:
-
-```
-{ "name": "VoltsIdle",      "unit": "V",  "lowValue":   0, "highValue": 500,    "stepSize": 1 },
-{ "name": "VoltsTx",    "unit": "V",  "lowValue":   0, "highValue": 500,    "stepSize": 1 },
-{ "name": "MinsSinceBoot",   "unit": "mins",  "lowValue":   0, "highValue": 600,    "stepSize": 10 },
-{ "name": "MinsSinceGPS",       "unit": "mins",  "lowValue":   0, "highValue": 600,    "stepSize": 20 },
-```
-For DEXT type 7 (high resolution GPS lock/loss times) the extended telemetry configuration on the traquito site looks like this:
-
-```
-{ "name": "since_lock",     "unit": "secs",   "lowValue":   0,    "highValue": 3600,    "stepSize": 1   },
-{ "name": "since_loss",      "unit": "secs",    "lowValue":   0,    "highValue":    3600,    "stepSize":  1   },
-{ "name": "since_boot_tens",      "unit": "mins",    "lowValue":   0,    "highValue":    36,    "stepSize":  1   },
-```
-
-For DEXT type 8 (misc GPS stats) the extended telemetry configuration on the traquito site looks like this:
-
-```
-{ "name": "most_sats_seen_today",      "unit": "Count",  "lowValue":   0, "highValue": 60,    "stepSize": 1 },
-{ "name": "seconds_for_1st_aquisition","unit": "Count","lowValue":   0, "highValue": 1800,    "stepSize": 1 },
-{ "name": "Vbus",   "unit": "mV",  "lowValue":   0, "highValue": 900,    "stepSize": 1 },
-```
+now
 
 
 
