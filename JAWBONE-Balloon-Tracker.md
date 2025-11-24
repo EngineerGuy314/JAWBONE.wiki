@@ -89,7 +89,11 @@ Misc specs:
 ![header connector_b](https://github.com/user-attachments/assets/6b0af13e-fbdf-4a78-a716-fed9db533f3a)
 
 You can put a very slight bend on some of the wires to ensure a snug fit. The board is clearly labelled with 5V, GND, USB Data + and USB Data -. Check the pinout on your USB cable to ensure the correct connections.
-* When first connected to a computer via USB the RP2040 will automatically show up as a USB thumb drive. Simply drag and drop the pre-compiled .uf2 file 
+* When first connected to a computer via USB the RP2040 will automatically show up as a USB thumb drive. Simply drag and drop the pre-compiled JAWBONE.uf2 file from [here](https://github.com/EngineerGuy314/JAWBONE/raw/main/build/JAWBONE.uf2) into it
+* (after then rebooting, the tracker will never enter that special thumb-drive mode again, unless you connect the BOOT pin to ground before plugging in the USB cable. not needed unless you compile a new version of the program)
+* After rebooting, the device will show up as a generic serial device. Consult your Device Manager or equivalent to see what comp port number it shows up as
+![data](https://github.com/user-attachments/assets/9dd70e34-fe86-4278-a664-22eb91f9beac)
+
 
 -serial connection (cable and pogo type connector)
 -putty etc
