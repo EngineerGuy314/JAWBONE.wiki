@@ -83,7 +83,7 @@ Misc specs:
 ---
 
 ## Quick Start instructions
-
+* pre-compiled .uf2 binary file is [here](https://github.com/EngineerGuy314/JAWBONE/raw/main/build/JAWBONE.uf2) 
 * the RP2040 micro-controller chip functions like a Raspberry Pi Pico and uses a USB connection for program download and configuration
 * because of reasons, there is no USB connector on the board. You can cut up an old USB and temporarily solder directly to the USB Data +/- pins on the board. However, the spacing of the through hole connections for the USB conductors match a standard pin header, so its recommended to make a simple "plug" like this from a header socket with long leads:
 
