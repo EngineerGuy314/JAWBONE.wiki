@@ -14,8 +14,9 @@
 14. [Making Hydrogen](#making-hydrogen)
 15. [Ordering PCBs](#ordering-pcbs)
 16. [Useful Links](#useful-links)
-17. [Acknowledgements](acknowledgements)
-18. [Disclaimers](#disclaimers)
+17. [Special Features](#special-features)
+18. [Acknowledgements](acknowledgements)
+19. [Disclaimers](#disclaimers)
 
 ---
 
@@ -113,12 +114,10 @@ Some other tips:
 * The default Band is H which is 20 Meter. Other options are F:40,G:30,H:20,I:17,J:15,K:12,L:10,M:6 (ie if you want it to transmit on 10 Meter you enter an L for the band selection)
 * The extended Telemetry configuration requires 3 (three) characters. To completely disable it enter 3 hyphens: ---
 * Each character in the extended Telemetry configuration corresponds to one of the 3 available ET slots (explained in greater detail in the "Extended Telemetry specifics" section below). But for example, in this example Telemetry configuration is 58- which means the first ET slot will be "type 5", the second will be "type 8" and the 3rd ET slot is disabled. This is important because during that slot there won't be any transmission, so the tracker can re-enable the GPS receiver to obtain a fresh position fix.
-
--serial connection (cable and pogo type connector)
--putty etc
--basic menu nav
--MUST explicitly set params! (ie --- for Telen)
-- light pattern!
+* Verbosity and Optional Debug should be set to 0 (zero) for flight. They are explained in the Special Features section below
+* The LED on the tracker is very useful for troubleshooting. The meanings of the different blink patterns:
+*  s
+*  d
 ---
 
 ## Compiling it yourself
@@ -217,6 +216,17 @@ kevins U4B protocol bible
 forum
 
 ---
+
+
+## Special Features
+
+verbosity and optional debug
+Frequency output mode
+Dallas sensors ?
+I2C?
+---
+
+
 
 ## Acknowledgements
 Placeholder text goes here.
