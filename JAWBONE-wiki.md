@@ -5,7 +5,7 @@
 2. [What does "JAWBONE" mean](#what-does-jawbone-mean)
 3. [Pros/Cons vs other trackers](#pros-and-cons)
 4. [Power requirements](#power-requirements)
-5. [Quick Start instructions](#quick-start-instructions)
+5. [Quick Start instructions](#quick-start-instructions)   NEED
 6. [Compiling it yourself](#compiling-it-yourself)
 7. [What is "basic" telemetry](#what-is-basic-telemetry)
 8. [How to pick a "channel"](#how-to-pick-a-channel)
@@ -15,9 +15,10 @@
 12. [Pictures](#pictures)
 13. [Flight examples](#flight-examples)
 14. [Making Hydrogen](#making-hydrogen)
-15. [Useful Links](#useful-links)
-16. [Acknowledgements](acknowledgements)
-17. [Disclaimers](#disclaimers)
+15. [Ordering PCBs](#ordering-pcbs)
+16. [Useful Links](#useful-links)
+17. [Acknowledgements](acknowledgements)
+18. [Disclaimers](#disclaimers)
 
 ---
 
@@ -102,10 +103,9 @@ If you wish to compile the program yourself (after making changes or modificatio
  source ~/.bashrc
  sudo reboot
 ```
-* Those commands will install the C compiler, the SDK from the Raspberry Pi foundation, and configure your build environment. There is most likely a simpler/better way to do this. Feel free to make suggestions.
+* Those commands will install the C compiler, the SDK from the Raspberry Pi foundation, and configure your build environment. There is most likely a simpler/better way to do this. Please feel free to make suggestions.
 * Clone this repository: ```git clone  https://github.com/EngineerGuy314/JAWBONE``` 
-* switch to its directory and execute build: ```cd JAWBONE
-./build.sh```
+* switch to its directory with ```cd JAWBONE``` and execute the build with: ```./build.sh```
 * May take a few minutes, if everything works it generates the program as ./build/JAWBONE.uf2
 
 ---
@@ -148,16 +148,21 @@ Placeholder text goes here.
 ## Making Hydrogen
 Placeholder text goes here.
 
+---
+
+## Ordering PCBs
+Placeholder text goes here.
 
 ---
+
 
 ## Useful Links
 
 tracking websites
+link to TWITS
 channel resevreation
 kevins U4B protocol bible
 forum
-
 
 ---
 
@@ -168,6 +173,7 @@ kevin,
 Hans
 roman
 Kazu
+
 
 
 ---
