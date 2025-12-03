@@ -90,11 +90,10 @@ Misc specs:
 ## Quick Start instructions
 * pre-compiled .uf2 binary file is [here](https://github.com/EngineerGuy314/JAWBONE/raw/main/build/JAWBONE.uf2) 
 * the RP2040 micro-controller chip functions like a Raspberry Pi Pico and uses a USB connection for program download and configuration
-* because of reasons, there is no USB connector on the board. You can cut up an old USB cable and temporarily solder directly to the USB Data +/- pins on the board. However, the spacing of the through hole connections for the USB conductors match a standard pin header, so its recommended to make a simple "plug" like this from a header socket with long leads:
+* ~~because of reasons, there is no USB connector on the board. You can cut up an old USB cable and temporarily solder directly to the USB Data +/- pins on the board. However, the spacing of the through hole connections for the USB conductors match a standard pin header, so its recommended to make a simple "plug" like this from a header socket with long leads:
 
-![header connector_b](https://github.com/user-attachments/assets/6b0af13e-fbdf-4a78-a716-fed9db533f3a)
 
-You can put a very slight bend on some of the wires to ensure a snug fit. The board is clearly labelled with 5V, GND, USB Data + and USB Data -. Check the pinout on your USB cable to ensure the correct connections!
+You can put a very slight bend on some of the wires to ensure a snug fit. The board is clearly labelled with 5V, GND, USB Data + and USB Data -. Check the pinout on your USB cable to ensure the correct connections!~~
 * When first connected to a computer via USB the RP2040 will automatically show up as a USB thumb drive. Simply drag and drop the pre-compiled JAWBONE.uf2 file from [here](https://github.com/EngineerGuy314/JAWBONE/raw/main/build/JAWBONE.uf2) into it
 * (after then rebooting, the tracker will never enter that special thumb-drive mode again, unless you connect the BOOT pin to ground before plugging in the USB cable. not needed unless you compile a new version of the program)
 * After rebooting, the device will show up as a generic serial device. Consult your Device Manager or equivalent to see what com port number it shows up as
