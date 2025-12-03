@@ -285,6 +285,12 @@ As a PDF file:
 
 ## Pictures
 
+
+![preview_wUSB](https://github.com/user-attachments/assets/63fc6521-f56e-48cd-87cf-595d7665150d)
+
+
+Newest version includes a break-away USB-C connector
+
 ![cropped](https://github.com/user-attachments/assets/1634a393-9cd7-44b2-ae49-e06fbff43f96)
 
 This picture shows the attachment of a 46mm monopole for GPS receive antenna. The 3 solar panels are isolated from each other with LM66100 diodes on the smaller PCB. Project and Gerber/BOM for the diode board are also in the /PCB folder
