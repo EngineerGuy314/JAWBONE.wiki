@@ -54,7 +54,7 @@ The acronym starts with "Just Another" because (unlike my previous tracker) this
 * Minimum order quantity from JLCPCB is 5
 * JAWBONE is somewhat more expensive than purchasing a Traquito/Pi-Pico combination, and definitively more expensive than building a Pico-WSPRer
 * limited to WSPR on the HF ham bands. No VHF or Lora APRS, no LoraWan
-* As of now there is no USB connector on board, you must connect a USB cable via soldering or spring pins
+* ~~As of now there is no USB connector on board, you must connect a USB cable via soldering or spring pins~~
 * Configuration is done via Putty or equivalent serial terminal, there is no browser based or standalone GUI for configuration
 * Use at your own risk. I will gladly try to help with any issues and provide support, but at the end of the day this is just a thing some guy posted to the internet. A commercial tracker such as a U4B from qrp-labs or a WSPR-TX-pico from Zachtek  would come from a reputable vendor with a good-faith obligation to provide you a functional device
 * No geofencing is currently implemented. Yes it will transmit your callsign even when traversing North Korean airspace. If the country where your callsign is registered has a reciprocity/extradition policy with the FCC equivalents of N. Korea, Yemen, Libya etc this project is not for you.
