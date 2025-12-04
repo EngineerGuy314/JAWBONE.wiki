@@ -104,20 +104,21 @@ Misc specs:
 
 * As soon as you plug in the tracker click connect in Putty and start tapping the spacebar to interrupt the boot process. Hopefully you will see something like this:
 
-![abb](https://github.com/user-attachments/assets/dca4b79a-ab80-49d3-ae5d-d491705ec02e)
+![screenshott](https://github.com/user-attachments/assets/963773fa-6b99-4e98-b477-37b5bbfdc14a)
+
 
 Configuration is mostly self explanatory. For instance, to change the callsign press 'C', then type in your callsign and press enter.
 
 **VERY IMPORTANT! The first time you configure a JAWBONE the user-config menu will probably read garbage values out of NVRAM. Go through EACH AND EVERY configuration option and enter a value, even if they already look correct!**
 
 Some other tips:
-* The Suffix/Zachtek option is going to be removed, but for now, disable it by configuring with a - (hyphen, aka dash, aka minus-sign)
 * The default Band is H which is 20 Meter. Other options are F:40,G:30,H:20,I:17,J:15,K:12,L:10,M:6 (ie if you want it to transmit on 10 Meter you enter an L for the band selection)
 * The extended Telemetry configuration requires 3 (three) characters. To completely disable it enter 3 hyphens: ---
 * Each character in the extended Telemetry configuration corresponds to one of the 3 available ET slots (explained in the "Extended Telemetry specifics" section below). But for example, in this example Telemetry configuration is 58- which means the first ET slot will be "type 5", the second will be "type 8" and the 3rd ET slot is disabled. You need at least one of the ET slots to be disabled so the tracker can re-enable the GPS receiver to obtain a fresh position fix.
 * Verbosity and Optional Debug should be set to 0 (zero) for flight. They are explained in the Special Features section below
 * The LED on the tracker is very useful for troubleshooting. The meanings of the different blink patterns:
-    * rapid blinking: no serial data being received from GPS module (normal during boot sequence for a few seconds)
+    * normal blinking (~3Hz): 20 second delay during startup to allow serial connection and boot interruption
+    * rapid blinking (~10Hz): no serial data being received from GPS module (normal during boot sequence for a few seconds)
     * 1 blink then pause: waiting to receive valid GPS position fix, not transmitting
     * 2 blinks then pause: valid GPS position fix received, waiting for start of timeslot to start transmitting
     * 3 blinks then pause: transmission in process, GPS receiver powered off
