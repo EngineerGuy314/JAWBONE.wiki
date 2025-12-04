@@ -32,8 +32,7 @@ This is an evolution of my  [pico-WSPRer](https://github.com/EngineerGuy314/pico
 ## What does "JAWBONE" mean
 JAWBONE is an acronym for **Just Another WSPR Beacon of Noisy Electronics**. The fact that the PCB kinda sorta has a jawbone shape is actually coincidence. 
 
-![bone_small](https://github.com/user-attachments/assets/d2cb3d3f-5de2-4b9f-9977-d728d1319262)
-
+![suerimposed](https://github.com/user-attachments/assets/c7bb4831-6570-4d24-baeb-f6b5e9a697f1)
 
 The acronym starts with "Just Another" because (unlike my previous tracker) this one uses a Si5351/MS5351 just like practically every other compact WSPR beacon out there.  And it's considered "Noisy Electronics" because technically the output of the xx5351 is a square wave, full of juicy harmonics. If this triggers you please read my explanation in the Disclaimer section below.
 
