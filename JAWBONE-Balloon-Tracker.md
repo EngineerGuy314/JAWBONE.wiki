@@ -58,7 +58,7 @@ The acronym starts with "Just Another" because (unlike my previous tracker) this
 * Configuration is done via Putty or equivalent serial terminal, there is no browser based or standalone GUI for configuration
 * Use at your own risk. I will gladly try to help with any issues and provide support, but at the end of the day this is just a thing some guy posted to the internet. A commercial tracker such as a U4B from qrp-labs or a WSPR-TX-pico from Zachtek  would come from a reputable vendor with a good-faith obligation to provide you a functional device
 * No geofencing is currently implemented. Yes it will transmit your callsign even when traversing North Korean airspace. If the country where your callsign is registered has a reciprocity/extradition policy with the FCC equivalents of N. Korea, Yemen, Libya etc this project is not for you.
-* There is no RF output filtering on board. 
+* There is no RF output filtering on board. You can add your own if needed, see disclaimer.
 
 ---
 
@@ -398,7 +398,7 @@ And thank you to Hans Summer, whose I2C and PLL routines I used from https://www
 
 ## Disclaimers
 
-This project transmits on amateur ham radio bands: you must have an appropriate amateur radio license to do so legally. Also, the MS53513 theoretically generates a square wave, which theoretically has an infinite number of high order harmonics. However, it is not particularly efficient at generating very high RF energy, and uses no amplifier. Furthermore, the dipole transmission antenna is trimmed to be resonant at your desired band and does not do a very good job at radiating anything else. During testing the amount of RF energy actually emitted outside of the passband and was well within limits. You are encouraged to perform your own testing and utilize additional filtering as needed to meet your local regulations.
+This project transmits on amateur ham radio bands: you must have an appropriate amateur radio license to do so legally. Also, the MS53513 theoretically generates a square wave, which theoretically has an infinite number of high order harmonics. However, it is not particularly efficient at generating very high RF energy, and uses no amplifier. Furthermore, the dipole transmission antenna is trimmed to be resonant at your desired band and does not do a very good job at radiating anything else. During testing the amount of RF energy actually emitted outside of the passband was well within limits. You are encouraged to perform your own testing and utilize additional filtering on the RF output as needed to meet your local regulations.
 
 
 
