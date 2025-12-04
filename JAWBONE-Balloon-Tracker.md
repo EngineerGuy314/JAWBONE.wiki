@@ -53,7 +53,6 @@ The acronym starts with "Just Another" because (unlike my previous tracker) this
 * Minimum order quantity from JLCPCB is 5
 * JAWBONE is somewhat more expensive than purchasing a Traquito/Pi-Pico combination, and definitively more expensive than building a Pico-WSPRer
 * limited to WSPR on the HF ham bands. No VHF or Lora APRS, no LoraWan
-* ~~As of now there is no USB connector on board, you must connect a USB cable via soldering or spring pins~~
 * Configuration is done via Putty or equivalent serial terminal, there is no browser based or standalone GUI for configuration
 * Use at your own risk. I will gladly try to help with any issues and provide support, but at the end of the day this is just a thing some guy posted to the internet. A commercial tracker such as a U4B from qrp-labs or a WSPR-TX-pico from Zachtek  would come from a reputable vendor with a good-faith obligation to provide you a functional device
 * No geofencing is currently implemented. Yes it will transmit your callsign even when traversing North Korean airspace. If the country where your callsign is registered has a reciprocity/extradition policy with the FCC equivalents of N. Korea, Yemen, Libya etc this project is not for you.
@@ -89,8 +88,6 @@ Misc specs:
 ## Quick Start instructions
 * pre-compiled .uf2 binary file is [here](https://github.com/EngineerGuy314/JAWBONE/raw/main/build/JAWBONE.uf2) 
 * the RP2040 micro-controller chip functions like a Raspberry Pi Pico and uses a USB connection for program download and configuration
-
- ~~because of reasons, there is no USB connector on the board. You can cut up an old USB cable and temporarily solder directly to the USB Data +/- pins on the board. However, the spacing of the through hole connections for the USB conductors match a standard pin header, so its recommended to make a simple "plug" like this from a header socket with long leads: You can put a very slight bend on some of the wires to ensure a snug fit. The board is clearly labelled with 5V, GND, USB Data + and USB Data -. Check the pinout on your USB cable to ensure the correct connections!~~
 * When first connected to a computer via USB the RP2040 will automatically show up as a USB thumb drive. Simply drag and drop the pre-compiled JAWBONE.uf2 file from [here](https://github.com/EngineerGuy314/JAWBONE/raw/main/build/JAWBONE.uf2) into it
 * (after then rebooting, the tracker will never enter that special thumb-drive mode again, unless you connect the BOOT pin to ground before plugging in the USB cable. not needed unless you compile a new version of the program)
 * After rebooting, the device will show up as a generic serial device. Consult your Device Manager or equivalent to see what com port number it shows up as
