@@ -71,7 +71,7 @@ If relying on the onboard MCP1640T to boost input voltage, the current consumpti
 
 The pin marked "5V" feeds into a 3.3V ldo regulator, which then feeds VBUS. VBUS is boosted if needed by a MCP1640T.
 
-So "5V" is a universal power input, tolerant of anything between approx 2v and 7v. (actual range probably much bigger, needs testing). 
+So "5V" is a universal power input, tolerant of anything between approx 2v and 6v. 
 
 If your power source will never exceed 3.3V you can wire it directly to the VBUS input, and bypass the LDO.
 
