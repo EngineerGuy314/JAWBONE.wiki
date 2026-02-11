@@ -362,6 +362,10 @@ U4B Telemetry Protocol and Channel system reference:
 
 [U4BProtocol](https://github.com/knormoyle/U4BProtocol) 
 
+[U4B protocol](https://qrp-labs.com/flights/s4#protocol)
+
+[origin of 600 channels](https://qrp-labs.com/u4b/u4bdecoding.html)
+
 Extremely helpful forum for all things pico balloon:
 
 [groups.io/picoballoon](https://groups.io/g/picoballoon/) 
