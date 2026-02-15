@@ -42,7 +42,8 @@ The acronym starts with "Just Another" because (unlike my previous tracker) this
 
 **_Pros:_**
 * The PCB (easily ordered from JLCPCB) arrives as a complete tracker (no external RaspberryPi Pico needed)
-* Still Cheaper than commercial trackers
+* Cheaper than commercial trackers ($28 or less even with tariffs+shipping)
+* Very lightweight at 2.2 gram
 * Fully open source, free and libre. you have permission to fork, change etc 
 * On board voltage booster allows running from ~2V
 * Several pre-configured Extended Telemetry options, including high-resolution positioning, analog voltage values, etc
