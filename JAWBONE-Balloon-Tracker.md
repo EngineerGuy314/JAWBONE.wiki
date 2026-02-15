@@ -361,9 +361,9 @@ For reserving channels:
 
 U4B Telemetry Protocol and Channel system reference:
 
-[U4BProtocol](https://github.com/knormoyle/U4BProtocol) 
+[U4BProtocol "current community consensus"](https://github.com/knormoyle/U4BProtocol) 
 
-[U4B protocol](https://qrp-labs.com/flights/s4#protocol)
+[U4B protocol from QRP Labs](https://qrp-labs.com/flights/s4#protocol)
 
 [origin of 600 channels](https://qrp-labs.com/u4b/u4bdecoding.html)
 
