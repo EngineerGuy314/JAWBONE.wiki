@@ -169,7 +169,7 @@ Channels can be registered/reserved at [https://traquito.github.io/channelmap/](
 
 ## Extended Telemetry overview
 
-"Extended" telemetry is a way for trackers to send additional, arbitrary data that gets received and recorded by the same worldwide WSPR monitoring system used for regular beacons. 
+"Extended" telemetry is a way for trackers to send additional, arbitrary data that gets received and recorded by the same worldwide WSPR monitoring system used for regular beacons. More recently it is called "Custom Telemetry".
 
 Hans Summers first implemented this on his U4B trackers, although initially limited to M and N (two large integers). Documentation from that period sometimes refers to this system as TELEN.
 
