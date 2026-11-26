@@ -378,7 +378,7 @@ Extremely helpful forum for all things pico balloon:
 
 There is a verbosity setting in the user-config menu, if set to a number between 1 and 9 it will show diagnostic and status information if you are connected to via the USB serial port during operation. 
 
-"Optional Debug" is a similar but more fine tuned method of seeing certain information.  Setting the 1st bit (ie setting Option-Debug equal to any odd number) will dump the raw data messages from the GPS module. Enabling the 2nd bit causes a small subset of debug messages. The 3rd bit is debugging for reading speed param from GPS data. The 4th bit (1000b) is for testing lat/lon code. The 5th bit (10000b) enables debugging output on a soft-serial port on  GPIO12 @ 9600 baud.
+"Optional Debug" is a similar but more fine tuned method of seeing certain information.  Setting the 1st bit (ie setting Option-Debug equal to any odd number) will dump the raw data messages from the GPS module. Enabling the 2nd bit causes a small subset of debug messages. The 3rd bit is debugging for reading speed param from GPS data. The 4th bit (1000b)  enables debugging output on a soft-serial port on  GPIO12 @ 9600 baud.
 
 The "Frequency output" mode in the user setup menu can be used to enable the Mi5351 module and output a fixed frequency, like a carrier wave. Good for testing antennas and measuring power consumption.
 
